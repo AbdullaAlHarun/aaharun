@@ -15,7 +15,7 @@ export const aiCourses = [
   },
   {
     name: "Mastering Agentic Coding",
-    school: "Learn With Hasin Hayder",
+    school: "lwhh.org",
     url: "https://lwhh.org/courses/mastering-agentic-coding",
     progress: 70,
   },
