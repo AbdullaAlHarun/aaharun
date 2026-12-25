@@ -36,7 +36,7 @@ export default function Hero() {
         <ThemeToggle />
       </header>
 
-      <section className="hero-main wrap">
+      <div className="hero-main wrap">
         <div className="hero-text">
           <h1>I connect business and code.</h1>
           <p className="lead">
@@ -54,7 +54,7 @@ export default function Hero() {
           <p className="muted">Open to internships and junior developer roles.</p>
         </div>
         <LayerStack active={active} />
-      </section>
+      </div>
 
       <section className="skills wrap" aria-label="Skills by layer">
         {layers.map((layer) => (

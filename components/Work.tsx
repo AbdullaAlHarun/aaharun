@@ -19,7 +19,7 @@ export default function Work() {
       <div className="tiles">
         <article id="kursplassen" className="tile tile-dark">
           <h3>
-            <ProjectIcon name="seat" size={74} />
+            <ProjectIcon name="seat" size={54} />
             Kursplassen
           </h3>
           <p>A course booking API. Two people click at the same moment, and there is one seat left.</p>
@@ -29,7 +29,7 @@ export default function Work() {
 
         <article id="bookscape" className="tile tile-warm">
           <h3>
-            <ProjectIcon name="house" size={74} />
+            <ProjectIcon name="house" size={54} />
             BookScape
           </h3>
           <p>

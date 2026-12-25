@@ -1,30 +1,40 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import ContourMap from "@/components/ContourMap";
 import { site } from "@/data/site";
 
-const topics = ["an internship", "a junior role", "a website project"];
+const topics = ["an internship", "a junior role", "a website project", "something else"];
 
-function introduction(name: string, company: string) {
-  if (name && company) return `My name is ${name} from ${company}. `;
-  if (name) return `My name is ${name}. `;
-  if (company) return `I am writing from ${company}. `;
-  return "";
-}
+type SendState = "idle" | "sending" | "sent" | "failed";
 
 export default function Contact() {
-  const [name, setName] = useState("");
-  const [company, setCompany] = useState("");
-  const [topic, setTopic] = useState(topics[0]);
+  const [sendState, setSendState] = useState<SendState>("idle");
   const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   useEffect(() => () => clearTimeout(timer.current), []);
 
-  const subject = `Let's talk about ${topic}`;
-  const body = `Hi Abdulla,\n\n${introduction(name.trim(), company.trim())}I want to talk about ${topic}.\n\n`;
-  const mailLink = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  // Sends the message to Netlify Forms, and Netlify sends it on to my email.
+  const send = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    data.set("subject", `Portfolio: ${data.get("name")} wants to talk about ${data.get("topic")}`);
+    setSendState("sending");
+    try {
+      const response = await fetch("/__forms.html", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
+      });
+      if (!response.ok) throw new Error(`Form answered ${response.status}`);
+      form.reset();
+      setSendState("sent");
+    } catch {
+      setSendState("failed");
+    }
+  };
 
   const copyAddress = async () => {
     try {
@@ -50,48 +60,65 @@ export default function Contact() {
           <p className="lead">I&apos;m looking for an internship or a junior role in Oslo. I can start right away.</p>
         </div>
 
-        <div className="letter">
+        <form className="letter" name="contact" method="POST" action="/__forms.html" onSubmit={send}>
+          <input type="hidden" name="form-name" value="contact" />
+          {/* People never see this field. If it has text, a robot filled it in. */}
+          <label className="trap" aria-hidden="true">
+            Leave this empty
+            <input name="website" tabIndex={-1} autoComplete="off" />
+          </label>
+
           <p className="letter-text">
             Hi Abdulla, my name is{" "}
-            <input
-              className="field"
-              aria-label="Your name"
-              placeholder="your name"
-              autoComplete="name"
-              value={name}
-              onChange={(event) => setName(event.target.value)}
-            />{" "}
+            <input className="field" name="name" aria-label="Your name" placeholder="your name" autoComplete="name" required />{" "}
             from{" "}
-            <input
-              className="field"
-              aria-label="Your company"
-              placeholder="company"
-              autoComplete="organization"
-              value={company}
-              onChange={(event) => setCompany(event.target.value)}
-            />
-            . I want to talk about{" "}
-            <select
-              className="field field-topic"
-              aria-label="Topic"
-              value={topic}
-              onChange={(event) => setTopic(event.target.value)}
-            >
-              {topics.map((option) => (
-                <option key={option}>{option}</option>
+            <input className="field" name="company" aria-label="Your company" placeholder="company" autoComplete="organization" />
+            <span className="stop">.</span> I want to talk about{" "}
+            <select className="field" name="topic" aria-label="Topic" defaultValue={topics[0]}>
+              {topics.map((topic) => (
+                <option key={topic}>{topic}</option>
               ))}
             </select>
-            .
+            <span className="stop">.</span> You can answer me at{" "}
+            <input
+              className="field field-email"
+              type="email"
+              name="email"
+              aria-label="Your email"
+              placeholder="your email"
+              autoComplete="email"
+              required
+            />
           </p>
+          <textarea
+            className="field field-message"
+            name="message"
+            aria-label="Your message"
+            placeholder="Write your message here"
+            rows={4}
+            required
+          />
+
           <div className="actions">
-            <a className="button" href={mailLink}>
-              Open the email
-            </a>
+            <button type="submit" className="button" disabled={sendState === "sending"}>
+              {sendState === "sending" ? "Sending" : "Send message"}
+            </button>
             <button type="button" className="text-link" onClick={copyAddress}>
               <span aria-live="polite">{copyLabel}</span>
             </button>
           </div>
-        </div>
+          <p className="letter-status" role="status">
+            {sendState === "sent" && "Thank you! Your message is sent. I will answer you by email."}
+            {sendState === "failed" &&
+              (process.env.NODE_ENV === "development" ? (
+                "This is a test on your computer. The form sends messages after the site is published on Netlify."
+              ) : (
+                <>
+                  The message was not sent. Please write to <a href={`mailto:${site.email}`}>{site.email}</a>.
+                </>
+              ))}
+          </p>
+        </form>
       </div>
     </section>
   );

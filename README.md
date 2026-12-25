@@ -22,6 +22,7 @@ Open http://localhost:3000. The page updates when you save a file.
 | Jobs, education, award, languages | `data/experience.ts` |
 | Skills and the Digital Business steps | `data/skills.ts` |
 | Colours, sizes, spacing | `app/globals.css` |
+| Logos | add the file to `public/logos/` and use it in `data/experience.ts` or `data/projects.ts` |
 | CV | replace `public/Abdulla-Al-Harun-CV.pdf`, keep the same name |
 
 Each section of the page is one file in `components/`.
@@ -36,6 +37,15 @@ npm run build
 
 The build creates plain files in `out/`. Netlify does this by itself (see `netlify.toml`).
 
+## Contact form
+
+Messages go through Netlify Forms, so the form only works on the published site.
+
+1. In Netlify, open **Forms** and choose **Enable form detection**. Then publish the site again.
+2. Open **Forms > Submission notifications** and add your email address.
+
+The field names in `public/__forms.html` and `components/Contact.tsx` must be the same.
+
 ## Credits
 
-Font: Schibsted Grotesk (SIL Open Font License). LinkedIn, GitHub and email icons: Bootstrap Icons (MIT).
+Font: Schibsted Grotesk (SIL Open Font License). LinkedIn, GitHub and email icons: Bootstrap Icons (MIT). Company and school logos belong to their owners.

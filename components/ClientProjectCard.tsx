@@ -2,14 +2,14 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import ProjectIcon from "@/components/ProjectIcon";
+import Logo from "@/components/Logo";
 import type { ClientProject } from "@/data/projects";
 
 export default function ClientProjectCard({ project }: { project: ClientProject }) {
   const [scrolled, setScrolled] = useState(false);
 
   return (
-    <article id={project.id} className="project">
+    <article id={project.id} className={`project project-${project.phoneSide}`}>
       <div className={`stage stage-${project.id} phone-${project.phoneSide} ${scrolled ? "is-scrolled" : ""}`}>
         <div className="browser">
           <div className="browser-bar">{project.domain}</div>
@@ -24,7 +24,7 @@ export default function ClientProjectCard({ project }: { project: ClientProject 
 
       <div className="project-text">
         <h3>
-          <ProjectIcon name={project.icon} size={92} />
+          <Logo src={project.logo} alt="" />
           {project.name}
         </h3>
         <div>

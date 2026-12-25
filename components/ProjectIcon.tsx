@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export type IconName = "truck" | "spray" | "seat" | "house";
+export type IconName = "seat" | "house";
 
 /* Two-colour gradients that give the icons soft light from above. */
 const gradients: Record<string, [string, string]> = {
@@ -12,42 +12,6 @@ const gradients: Record<string, [string, string]> = {
 };
 
 const drawings: Record<IconName, (fill: (name: string) => string) => ReactNode> = {
-  truck: (fill) => (
-    <>
-      <path d="M120 50h15q9 0 12 8l7 19q2 5 2 10v19q0 6-6 6h-30z" fill={fill("coral")} />
-      <path d="M128 58h8q4 0 6 4l6 16h-20z" fill="#d9f3f5" />
-      <rect x="8" y="30" width="118" height="82" rx="16" fill={fill("cream")} />
-      <path d="M8 88h118v14q0 10-10 10H22q-14 0-14-12z" fill={fill("coral")} />
-      <rect x="24" y="50" width="82" height="30" rx="4" fill="#27313a" />
-      <rect x="34" y="66" width="8" height="12" rx="2" fill="#41e8cb" />
-      <rect x="46" y="62" width="8" height="16" rx="2" fill="#fff3e3" />
-      <circle cx="80" cy="70" r="7" fill="#ffc9a8" />
-      <path d="M73 69a7 7 0 0 1 14 0z" fill="#ffffff" />
-      <rect x="19" y="79" width="92" height="6" rx="3" fill="#ffffff" />
-      <path d="M22 38h86l7 15H15z" fill="#ffffff" />
-      <path d="M22 38h12.3l-3 15H15zM46.6 38h12.3l-.6 15H43.6zM71.2 38h12.3l2 15H71.9zM95.8 38H108l7 15h-14.7z" fill="#f0705a" />
-      <circle cx="38" cy="112" r="14" fill="#171b20" />
-      <circle cx="38" cy="112" r="6" fill="#cfdade" />
-      <circle cx="120" cy="112" r="14" fill="#171b20" />
-      <circle cx="120" cy="112" r="6" fill="#cfdade" />
-    </>
-  ),
-  spray: (fill) => (
-    <>
-      <circle cx="24" cy="30" r="9" fill="#d9f3f5" opacity=".9" />
-      <circle cx="40" cy="14" r="5" fill="#d9f3f5" opacity=".8" />
-      <circle cx="12" cy="50" r="5" fill="#d9f3f5" opacity=".7" />
-      <circle cx="21" cy="27" r="2.5" fill="#ffffff" />
-      <path d="M62 38q-3 14-11 24h9q8-9 11-22z" fill="#e8604b" />
-      <rect x="75" y="34" width="26" height="24" fill="#aebcc2" />
-      <path d="M58 12h40q12 0 12 13v13H70q-12 0-15-8-3-10 3-18z" fill={fill("white")} />
-      <rect x="70" y="50" width="36" height="11" rx="4" fill={fill("white")} />
-      <path d="M66 62h44q14 4 15 18l3 42q1 14-13 14H61q-14 0-13-14l3-42q1-14 15-18z" fill={fill("mint")} />
-      <rect x="62" y="82" width="52" height="38" rx="9" fill="#ffffff" />
-      <path d="M88 88q11 13 11 19a11 11 0 0 1-22 0q0-6 11-19z" fill="#1fbfa5" />
-      <path d="M57 80q1-8 7-10" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" fill="none" opacity=".7" />
-    </>
-  ),
   seat: (fill) => (
     <>
       <rect x="48" y="108" width="10" height="26" rx="4" fill="#171b20" />

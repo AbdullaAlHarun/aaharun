@@ -1,3 +1,4 @@
+import Logo from "@/components/Logo";
 import { facts, jobs } from "@/data/experience";
 import { site } from "@/data/site";
 
@@ -13,7 +14,10 @@ export default function Experience() {
             {facts.map((fact) => (
               <div key={fact.label}>
                 <dt>{fact.label}</dt>
-                <dd>{fact.value}</dd>
+                <dd>
+                  {fact.value}
+                  {fact.logo && <Logo src={fact.logo} alt="" />}
+                </dd>
               </div>
             ))}
           </dl>
@@ -25,7 +29,10 @@ export default function Experience() {
         <ol className="jobs">
           {jobs.map((job) => (
             <li key={job.period + job.title} className="job">
-              <p className="job-period">{job.period}</p>
+              <div className="job-side">
+                <p className="job-period">{job.period}</p>
+                {job.logo && <Logo src={job.logo.src} alt={job.logo.alt} />}
+              </div>
               <div>
                 <h3>{job.title}</h3>
                 <p className="accent">{job.place}</p>

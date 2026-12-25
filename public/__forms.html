@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Form setup</title>
+  </head>
+  <body>
+    <!-- Netlify reads this file when it publishes the site, and then accepts messages from the contact form.
+         The names here must be the same as in components/Contact.tsx. -->
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="website" hidden>
+      <input type="hidden" name="subject" data-remove-prefix value="New message from your portfolio" />
+      <input name="name" />
+      <input name="company" />
+      <input name="topic" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+      <input name="website" />
+    </form>
+  </body>
+</html>

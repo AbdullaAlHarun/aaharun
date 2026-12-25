@@ -1,7 +1,7 @@
 export type ClientProject = {
   id: string;
   name: string;
-  icon: "truck" | "spray";
+  logo: string;
   description: string;
   tech: string;
   url: string;
@@ -16,7 +16,7 @@ export const clientProjects: ClientProject[] = [
   {
     id: "norvogn",
     name: "Norvogn",
-    icon: "truck",
+    logo: "/logos/norvogn.svg",
     description:
       "An online showroom for food trucks and trailers. Customers compare models, read a buying guide and ask for a quote, in Norwegian or English.",
     tech: "Next.js, TypeScript, Tailwind CSS",
@@ -29,7 +29,7 @@ export const clientProjects: ClientProject[] = [
   {
     id: "vasky",
     name: "Vasky",
-    icon: "spray",
+    logo: "/logos/vasky.webp",
     description:
       "A website for a cleaning company in the Oslo area. Visitors see services and prices, read customer reviews and send a quote request.",
     tech: "Next.js, Norwegian and English",
