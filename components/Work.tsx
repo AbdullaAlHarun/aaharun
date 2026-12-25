@@ -7,10 +7,7 @@ import { clientProjects } from "@/data/projects";
 export default function Work() {
   return (
     <section id="work" className="work wrap-wide">
-      <div className="work-head">
-        <h2>Selected work</h2>
-        <p className="muted">Two websites that real companies use today, an API and a booking platform.</p>
-      </div>
+      <h2>Selected work</h2>
 
       {clientProjects.map((project) => (
         <ClientProjectCard key={project.id} project={project} />

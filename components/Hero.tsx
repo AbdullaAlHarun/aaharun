@@ -51,7 +51,7 @@ export default function Hero() {
               See my work
             </a>
           </div>
-          <p className="muted">Open to internships and junior developer roles.</p>
+          <p className="muted">Open to internships and roles in software development and digital business.</p>
         </div>
         <LayerStack active={active} />
       </div>
