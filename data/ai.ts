@@ -8,7 +8,7 @@ export const aiSteps = [
 
 export const aiCourses = [
   {
-    name: "AI Coder: Claude Code and Coding Agents",
+    name: "AI Coder: Complete Claude Code & Coding Agents",
     school: "Udemy",
     url: "https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/",
     progress: 70,
