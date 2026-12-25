@@ -1,7 +1,7 @@
 /** The "Engineering with AI" card. Update "progress" when a course moves forward. */
 export const aiSteps = [
   { title: "Plan", text: "On Norvogn, Codex follows my written rules: the goal, the stack and what it must not do." },
-  { title: "Build", text: "Codex and Claude help me write code, find errors and understand new tools." },
+  { title: "Build", text: "I use Codex on client work, and I built this website together with Claude." },
   { title: "Review", text: "I check AI code against the requirements and change what does not fit." },
   { title: "Test", text: "On Kursplassen, I tested AI suggestions against the running API before I kept them." },
 ];
