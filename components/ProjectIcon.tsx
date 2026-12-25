@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export type IconName = "seat" | "house";
+export type IconName = "seat" | "house" | "robot";
 
 /* Two-colour gradients that give the icons soft light from above. */
 const gradients: Record<string, [string, string]> = {
@@ -37,6 +37,19 @@ const drawings: Record<IconName, (fill: (name: string) => string) => ReactNode> 
       <rect x="102" y="86" width="18" height="20" rx="4" fill="#a6d9f7" />
       <path d="M49 86v20M40 96h18M111 86v20M102 96h18" stroke="#ffffff" strokeWidth="2.5" />
       <circle cx="80" cy="48" r="8" fill="#ffe9d6" />
+    </>
+  ),
+  robot: (fill) => (
+    <>
+      <path d="M80 30V14" stroke="#8fa3ad" strokeWidth="6" strokeLinecap="round" />
+      <circle cx="80" cy="12" r="8" fill={fill("coral")} />
+      <rect x="14" y="62" width="16" height="34" rx="8" fill={fill("sky")} />
+      <rect x="130" y="62" width="16" height="34" rx="8" fill={fill("sky")} />
+      <rect x="26" y="30" width="108" height="96" rx="28" fill={fill("mint")} />
+      <rect x="40" y="48" width="80" height="50" rx="20" fill="#151818" />
+      <circle cx="63" cy="73" r="8" fill={fill("white")} />
+      <circle cx="97" cy="73" r="8" fill={fill("white")} />
+      <path d="M66 111h28" stroke="#151818" strokeWidth="6" strokeLinecap="round" />
     </>
   ),
 };
