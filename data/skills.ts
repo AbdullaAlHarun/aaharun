@@ -18,7 +18,7 @@ export const route = [
   },
   {
     title: "Plan the project",
-    text: "I coordinated software teams, tracked delivery and kept stakeholders updated.",
+    text: "I worked as a project manager for software teams. I followed the progress and kept everyone updated.",
     proof: "Project manager in Dhaka, 2014 to 2018",
   },
   {

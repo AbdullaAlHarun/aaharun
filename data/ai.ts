@@ -1,9 +1,9 @@
-/** The "Engineering with AI" card. Update "progress" when a course moves forward. */
+/** The "Engineering with AI" card. */
 export const aiSteps = [
-  { title: "Plan", text: "On Norvogn, Codex follows my written rules: the goal, the stack and what it must not do." },
-  { title: "Build", text: "I use Codex on client work, and I built this website together with Claude." },
-  { title: "Review", text: "I check AI code against the requirements and change what does not fit." },
-  { title: "Test", text: "On Kursplassen, I tested AI suggestions against the running API before I kept them." },
+  { title: "Plan", text: "I write down the goal, the tools and the rules before the AI starts." },
+  { title: "Build", text: "I use Codex and Claude to write code and to find errors." },
+  { title: "Review", text: "I read the code and change what doesn't fit the task." },
+  { title: "Test", text: "I run it on my own machine before I keep it." },
 ];
 
 export const aiCourses = [
@@ -11,13 +11,11 @@ export const aiCourses = [
     name: "AI Coder: Complete Claude Code & Coding Agents",
     school: "Udemy",
     url: "https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/",
-    progress: 70,
   },
   {
     name: "Mastering Agentic Coding",
     school: "lwhh.org",
     url: "https://lwhh.org/courses/mastering-agentic-coding",
-    progress: 70,
   },
 ];
 

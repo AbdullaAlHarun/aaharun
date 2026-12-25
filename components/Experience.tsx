@@ -8,7 +8,7 @@ export default function Experience() {
       <div className="experience-inner wrap">
         <div className="experience-intro">
           <h2>
-            <span>Business first,</span> <span>then code.</span> <span className="accent">Now both.</span>
+            <span>I managed</span> <span>projects before</span> <span className="accent">I wrote code.</span>
           </h2>
           <dl>
             {facts.map((fact) => (

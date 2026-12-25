@@ -9,7 +9,7 @@ export default function DigitalBusiness() {
         <div>
           <h2>Digital Business tells me what is worth building.</h2>
           <p className="lead">
-            Then I help build it. This is how I can support a team, from the first idea to a working product.
+            At BI I learn how companies work. As a developer I build what they need. A team can use me for both.
           </p>
         </div>
         <div>

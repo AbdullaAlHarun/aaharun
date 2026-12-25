@@ -8,7 +8,7 @@ export default function AiCard() {
         <ProjectIcon name="robot" size={54} />
         Engineering with AI
       </h3>
-      <p>AI agents help me work faster. I make the plan, check the code and stay responsible for the result.</p>
+      <p>I use AI tools when I code. I still plan the work, read the code and test it myself.</p>
 
       <ol className="ai-steps">
         {aiSteps.map((step) => (
@@ -26,18 +26,13 @@ export default function AiCard() {
             {aiCourses.map((course) => (
               <li key={course.name}>
                 <a href={course.url}>{course.name}</a>
-                <span>
-                  {course.school}, about {course.progress}% done
-                </span>
-                <div className="ai-bar" aria-hidden="true">
-                  <i style={{ width: `${course.progress}%` }} />
-                </div>
+                <span>{course.school}</span>
               </li>
             ))}
           </ul>
         </div>
         <div>
-          <h4>What they cover</h4>
+          <h4>What I learn there</h4>
           <ul className="tags">
             {aiTopics.map((topic) => (
               <li key={topic}>{topic}</li>

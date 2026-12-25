@@ -942,20 +942,6 @@ img {
   font-size: 14.5px;
 }
 
-.ai-bar {
-  height: 5px;
-  margin-top: auto;
-  border-radius: 5px;
-  background: #38414b;
-}
-
-.ai-bar i {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--mint);
-}
-
 .tile-picture {
   position: relative;
   flex: 1;

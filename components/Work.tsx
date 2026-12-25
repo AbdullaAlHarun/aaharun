@@ -31,7 +31,7 @@ export default function Work() {
             BookScape
           </h3>
           <p>
-            A two-sided booking site. Guests search and book by date. Hosts list venues and manage their bookings.
+            A booking site for guests and hosts. Guests search and book by date. Hosts add their places and manage the bookings.
           </p>
           <p>React, Tailwind CSS, REST API</p>
           <a className="text-link" href="https://book-scape-app.netlify.app">

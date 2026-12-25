@@ -21,7 +21,7 @@ Open http://localhost:3000. The page updates when you save a file.
 | Client projects | `data/projects.ts` |
 | Jobs, education, award, languages | `data/experience.ts` |
 | Skills and the Digital Business steps | `data/skills.ts` |
-| AI card and course progress | `data/ai.ts` |
+| AI card and courses | `data/ai.ts` |
 | Colours, sizes, spacing | `app/globals.css` |
 | Logos | add the file to `public/logos/` and use it in `data/experience.ts` or `data/projects.ts` |
 | CV | replace `public/Abdulla-Al-Harun-CV.pdf`, keep the same name |

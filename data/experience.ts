@@ -15,7 +15,7 @@ export const jobs: Job[] = [
     title: "Bachelor's in Digital Business",
     logo: { src: "/logos/bi.webp", alt: "BI logo" },
     place: "BI Norwegian Business School, Oslo",
-    text: "How companies grow with technology: strategy, marketing, management and new business models.",
+    text: "I study strategy, marketing, management and how companies use technology.",
     tags: ["Strategy", "Business models", "Management"],
   },
   {
@@ -23,7 +23,7 @@ export const jobs: Job[] = [
     title: "Backend Development",
     logo: { src: "/logos/goxtad.svg", alt: "Goxtad logo" },
     place: "Goxtad Akademiet (formerly Gokstad), Oslo",
-    text: "Building APIs and databases, with login, roles and tests.",
+    text: "I learn to build APIs and databases with login, user roles and tests.",
     tags: ["C#", ".NET", "MySQL", "Docker"],
   },
   {
@@ -43,7 +43,7 @@ export const jobs: Job[] = [
     title: "Frontend Development",
     logo: { src: "/logos/noroff.webp", alt: "Noroff logo" },
     place: "Noroff, Oslo",
-    text: "Two years of frontend work. Won the Golden Egg award for Best Student Work in 2024.",
+    text: "Two years of frontend studies. I won the Golden Egg award for Best Student Work in 2024.",
     tags: ["React", "JavaScript", "HTML", "CSS"],
   },
   {
@@ -51,14 +51,14 @@ export const jobs: Job[] = [
     title: "Warehouse operative",
     logo: { src: "/logos/dsv.svg", alt: "DSV logo" },
     place: "DSV, Vestby",
-    text: "Prepared and checked customer orders, and supported packaging and stock movement.",
+    text: "I prepared and checked customer orders, and helped with packaging and stock.",
     tags: [],
   },
   {
     period: "2014 to 2018",
     title: "Project manager",
     place: "MH Technology, Dhaka",
-    text: "Coordinated software projects across technical teams, tracked delivery and updated stakeholders.",
+    text: "I coordinated software projects with technical teams, tracked delivery and kept stakeholders updated.",
     tags: ["Project coordination", "Delivery", "Stakeholders"],
   },
 ];
