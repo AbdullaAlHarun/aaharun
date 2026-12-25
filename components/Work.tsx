@@ -3,6 +3,7 @@ import ClientProjectCard from "@/components/ClientProjectCard";
 import ProjectIcon from "@/components/ProjectIcon";
 import SeatDemo from "@/components/SeatDemo";
 import { clientProjects } from "@/data/projects";
+import { aiSteps } from "@/data/skills";
 
 export default function Work() {
   return (
@@ -44,6 +45,20 @@ export default function Work() {
               height={859}
             />
           </div>
+        </article>
+
+        <article id="ai" className="tile tile-mint">
+          <h3>Engineering with AI</h3>
+          <p>I use AI coding agents to work faster, and I stay responsible for the code.</p>
+          <ol className="ai-steps">
+            {aiSteps.map((step) => (
+              <li key={step.title}>
+                <h4>{step.title}</h4>
+                <p>{step.text}</p>
+              </li>
+            ))}
+          </ol>
+          <p>OpenAI Codex, Claude, ChatGPT, AGENTS.md</p>
         </article>
       </div>
     </section>

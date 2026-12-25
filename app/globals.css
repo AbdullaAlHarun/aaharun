@@ -852,6 +852,29 @@ img {
   padding-right: 32px;
 }
 
+.tile-mint {
+  grid-column: 1 / -1;
+  background: #c9ebe2;
+  color: #10201f;
+}
+
+.tile-mint h3 + p {
+  max-width: none;
+}
+
+.ai-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px clamp(24px, 4vw, 48px);
+  margin-block: 14px;
+}
+
+.ai-steps h4 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
 .tile-picture {
   position: relative;
   flex: 1;
@@ -1293,7 +1316,8 @@ img {
     display: none;
   }
 
-  .steps {
+  .steps,
+  .ai-steps {
     grid-template-columns: minmax(0, 1fr);
   }
 

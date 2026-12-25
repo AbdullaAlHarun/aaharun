@@ -32,7 +32,7 @@ export const jobs: Job[] = [
     logo: { src: "/logos/portfolio.svg", alt: "" },
     place: "Self-employed, Oslo",
     text: "I build, test and maintain responsive websites for clients.",
-    tags: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+    tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "AI coding agents"],
     links: [
       { label: "norvogn.no", url: "https://norvogn.no" },
       { label: "vasky-renhold.no", url: "https://vasky-renhold.no" },

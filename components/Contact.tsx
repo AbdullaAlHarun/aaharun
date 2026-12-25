@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import ContourMap from "@/components/ContourMap";
 import { site } from "@/data/site";
 
-const topics = ["an internship", "a junior role", "a website project", "something else"];
+const topics = ["an internship", "a job", "a website project", "something else"];
 
 type SendState = "idle" | "sending" | "sent" | "failed";
 
@@ -57,7 +57,10 @@ export default function Contact() {
           <h2>
             <span>Need someone</span> <span>who speaks both?</span>
           </h2>
-          <p className="lead">I&apos;m looking for an internship or a junior role in Oslo. I can start right away.</p>
+          <p className="lead">
+            I&apos;m looking for an internship or a role in software development or digital business in Oslo. I can start
+            right away.
+          </p>
         </div>
 
         <form className="letter" name="contact" method="POST" action="/__forms.html" onSubmit={send}>

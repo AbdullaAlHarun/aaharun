@@ -10,6 +10,22 @@ export const layers: Layer[] = [
   { id: "database", name: "Database", skills: "SQL, MySQL, MongoDB, pandas" },
 ];
 
+/** How I work with AI coding agents. */
+export const aiSteps = [
+  {
+    title: "Brief the agent",
+    text: "On Norvogn, Codex works from written project rules: the goal, the stack, the design and what it must not do.",
+  },
+  {
+    title: "Review the code",
+    text: "I check AI suggestions against the requirements before I keep them, and I change what does not fit.",
+  },
+  {
+    title: "Test the result",
+    text: "On Kursplassen, I checked AI suggestions against the API running on my own machine.",
+  },
+];
+
 export const route = [
   {
     title: "Understand the business",
