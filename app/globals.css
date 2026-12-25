@@ -620,8 +620,8 @@ img {
 
 .steps {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-  gap: 32px 48px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px clamp(24px, 4vw, 48px);
 }
 
 .steps li {
@@ -1305,6 +1305,10 @@ img {
 @media (max-width: 760px) {
   .route {
     display: none;
+  }
+
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .steps li::before {
