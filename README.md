@@ -1,72 +1,52 @@
-# Abdulla Al Harun – Portfolio Website
+# Abdulla Al Harun, portfolio
 
-This is my personal portfolio website showcasing selected frontend development projects and skills. Built with modern technologies, it represents my work, design approach, and development capabilities.
+My portfolio site. Built with Next.js, React and TypeScript, hosted on Netlify.
 
-## 🔗 Live Website
+## Run it on your computer
 
-👉 [Visit Portfolio](https://abdullaalharun.netlify.app/)  
+You need Node.js 22.
 
----
+```bash
+npm install
+npm run dev
+```
 
-## 📁 Projects Featured
+Open http://localhost:3000. The page updates when you save a file.
 
-### 1. **BookScape – Holidaze App**
-A full-stack accommodation booking platform developed using **React**, **Tailwind CSS**, and the Noroff API.
+## Where things are
 
-- User authentication, venue management, booking system.
-- Built for the final exam project (JavaScript Frameworks).
+| I want to change | File |
+| --- | --- |
+| Email, LinkedIn, GitHub links | `data/site.ts` |
+| Client projects | `data/projects.ts` |
+| Jobs, education, award, languages | `data/experience.ts` |
+| Skills and the Digital Business steps | `data/skills.ts` |
+| AI card and courses | `data/ai.ts` |
+| Colours, sizes, spacing | `app/globals.css` |
+| Logos | add the file to `public/logos/` and use it in `data/experience.ts` or `data/projects.ts` |
+| CV | replace `public/Abdulla-Al-Harun-CV.pdf`, keep the same name |
 
-🔗 [Live Site](https://book-scape-app.netlify.app)  
-📂 [GitHub Repo](https://github.com/AbdullaAlHarun/Bookscape)
+Each section of the page is one file in `components/`.
 
----
+## Check before publishing
 
-### 2. **Community Science Museum**
-An educational website aimed at children and families, designed using **HTML** and **CSS**.
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
 
-- Responsive, WCAG-compliant design.
-- Built for Semester Project 2.
+The build creates plain files in `out/`. Netlify does this by itself (see `netlify.toml`).
 
-🔗 [Live Site](https://science-museum-tau.vercel.app/index.html)  
-📂 [GitHub Repo](https://github.com/AbdullaAlHarun/science-museum)
+## Contact form
 
----
+Messages go through Netlify Forms, so the form only works on the published site.
 
-### 3. **Antiochia Grill – Restaurant Website**
-A modern, responsive site for a Turkish restaurant with menu and delivery integration.
+1. In Netlify, open **Forms** and choose **Enable form detection**. Then publish the site again.
+2. Open **Forms > Submission notifications** and add your email address.
 
-- HTML & CSS, deployed with Netlify.
-- Live for real-world use.
+The field names in `public/__forms.html` and `components/Contact.tsx` must be the same.
 
-🔗 [Live Site](https://antiochiagrill.no)  
-📂 [GitHub Repo](https://github.com/AbdullaAlHarun/antiochia-grill)
+## Credits
 
----
-
-## 🛠️ Tech Stack
-
-- **React**
-- **Tailwind CSS**
-- **HTML5 / CSS3**
-- **Vite**
-- **JavaScript**
-- **Netlify** & **Vercel** for deployment
-- **Figma** for UI design
-
----
-
-## 📌 About Me
-
-I'm Abdulla Al Harun — a creative and passionate **Frontend Developer** focused on crafting accessible, user-centered web experiences. This portfolio demonstrates my skills in both design and code.
-
-Feel free to connect:
-
-- [LinkedIn](https://www.linkedin.com/in/abdullaalharun/)
-- [GitHub](https://github.com/AbdullaAlHarun)
-- [YouTube](https://www.youtube.com/@ExploreArounds)
-
----
-
-## 📄 License
-
-This project is open-source and for portfolio demonstration purposes only.
+Font: Schibsted Grotesk (SIL Open Font License). LinkedIn, GitHub and email icons: Bootstrap Icons (MIT). Company and school logos belong to their owners.
